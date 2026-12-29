@@ -16,4 +16,4 @@ Follow the books one chapter at a time.
 - Include your language version, build and run instructions, and a small sample render in your README.
 - Exclude build output and binaries. Open one pull request per milestone.
 
-[Contribution guide](CONTRIBUTING.md) · [Implementations](implementations/) · [Issues](https://github.com/nira-community/cpu-raytracer/issues) · [MIT License](LICENSE)
+[Contribution guide](CONTRIBUTING.md) · [MIT License](LICENSE)
